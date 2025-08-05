@@ -10,7 +10,7 @@ class Home extends StatelessWidget {
         context: context,
         builder: (context) => AlertDialog(
           title: Text("Login Alert"),
-          content: Text("Are you sure, you wan to continue?"),
+          content: Text("Are you sure, you want to continue?"),
           actions: [
             TextButton(
               onPressed: () {
