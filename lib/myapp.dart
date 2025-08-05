@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_application_about_dialog/home.dart';
 
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
